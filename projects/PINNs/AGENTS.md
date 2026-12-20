@@ -12,7 +12,8 @@ Exploration and proof of concept: test PINNs on simple PDEs and record accuracy,
 
 1. **One implementation.** Problems, references, models, losses and training live in `pinns/`. Scripts and notebooks import from it and do not copy solver logic.
 2. **iMac:** PyTorch 2.2.2 on Python 3.12 (`requirements-intel-mac.txt`). Device chosen by a parameter; no CUDA- or MPS-only paths.
-3. Report the relative L² error on a fixed evaluation grid separate from the training points.
+3. Report the relative L² error on a fixed evaluation grid separate from the training points, and the training loss separately.
+4. When reproducing a method from a paper, state what was implemented exactly and what was adapted.
 
 ## Results
 
