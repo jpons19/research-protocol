@@ -1,8 +1,7 @@
 # AGENTS.md: neutron-star-cooling
 
 Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Non-magnetic NS cooling solver, five CompOSE EOS, reproducible examples
-and a review article draft. Layout: [README.md](README.md). Status: [CHANGELOG.md](CHANGELOG.md) + `docs/article/EDITORIAL_NOTES.md`
-*(consider merging into one docs/STATUS.md)*.
+and a review article draft. Layout: [README.md](README.md). Status: [CHANGELOG.md](CHANGELOG.md) (code and data snapshots); article state in [docs/article/EDITORIAL_NOTES.md](docs/article/EDITORIAL_NOTES.md).
 
 ## Reference choices
 
@@ -24,6 +23,10 @@ Target 1.4 M☉, B = 0, Gudmundsson envelope, pairing models 7/12/8, initial uni
 
 CompOSE EOS tables live in `code/eos/` with their provider README and notices, bytes unmodified (G2.5). Reader masks (BSk25/26 rows) apply only in code.
 
-## Cleanup
+## Branches
 
-`GITHUB_SETUP.md` (Catalan, one-time zip-to-GitHub instructions) is obsolete now that the repository exists: remove or move to `docs/legacy/`.
+`main` only. `axion-envelope` (GitHub) is archived: superseded by the separate repository `axion-envelope-ns`; do not build on it.
+
+## Commands
+
+`make test` (fast suite), `make quick` (1000-yr run), `make plots`, `make paper`. Environment: Python 3.12 `.venv` with `code/requirements.txt`.
