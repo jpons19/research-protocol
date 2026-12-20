@@ -1,6 +1,6 @@
 # AGENTS.md: collapse
 
-Project rules on top of the global protocol. GR core-collapse code `pycollapse` (Romero et al. 1996 formulation)
+Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). GR core-collapse code `pycollapse` (Romero et al. 1996 formulation)
 with an axion-field extension. Layout and usage: [README.md](README.md). Validation: [docs/validation.md](docs/validation.md).
 Status: `studies/STATUS.md` *(to create: index of Phase A/B with links; today the state is spread over Phase-A.md, Phase-B.md, campaign-plan.md)*.
 

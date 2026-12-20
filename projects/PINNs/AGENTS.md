@@ -1,6 +1,6 @@
 # AGENTS.md: PINNs
 
-Project rules on top of the global protocol. Layout: [README.md](README.md). Status: [docs/ROADMAP.md](docs/ROADMAP.md);
+Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Layout: [README.md](README.md). Status: [docs/ROADMAP.md](docs/ROADMAP.md);
 results in [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md). Runs follow the `numerical-experiment` skill.
 *Agreed with the project owner on 19 December 2026.*
 

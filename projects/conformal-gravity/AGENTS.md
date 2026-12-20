@@ -1,6 +1,6 @@
 # AGENTS.md: conformal-gravity
 
-Project rules on top of the global protocol. Research project on Mannheim's conformal gravity and neutron stars.
+Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Research project on Mannheim's conformal gravity and neutron stars.
 Status (single progress document): [docs/project_summary.html](docs/project_summary.html) — read it before starting.
 
 ## Physics rules agreed with the owner

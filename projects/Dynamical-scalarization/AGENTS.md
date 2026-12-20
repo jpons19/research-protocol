@@ -1,6 +1,6 @@
 # AGENTS.md: Dynamical-scalarization
 
-Project rules on top of the global protocol. Spherically symmetric Einstein–scalar–Gauss–Bonnet (EMSGB) evolution
+Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Spherically symmetric Einstein–scalar–Gauss–Bonnet (EMSGB) evolution
 (`edgb_py/`), static solutions and linear thresholds (`estatico/`), paper figures (`figuras_paper/`).
 Status: `STATUS.md` *(to create; the README is currently one line and dated decisions live inside edgb_py/README.md and figuras_paper/LEEME.md)*.
 

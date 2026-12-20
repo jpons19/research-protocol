@@ -1,6 +1,6 @@
 # AGENTS.md: neutron-star-cooling
 
-Project rules on top of the global protocol. Non-magnetic NS cooling solver, five CompOSE EOS, reproducible examples
+Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Non-magnetic NS cooling solver, five CompOSE EOS, reproducible examples
 and a review article draft. Layout: [README.md](README.md). Status: [CHANGELOG.md](CHANGELOG.md) + `docs/article/EDITORIAL_NOTES.md`
 *(consider merging into one docs/STATUS.md)*.
 

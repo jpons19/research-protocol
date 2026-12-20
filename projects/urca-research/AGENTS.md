@@ -1,6 +1,6 @@
 # AGENTS.md: urca-research
 
-Project rules on top of the global protocol (`~/.codex/AGENTS.md` / `~/.claude/CLAUDE.md`). Layout: [README.md](README.md).
+Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Layout: [README.md](README.md).
 Status: [docs/ROADMAP.md](docs/ROADMAP.md). Literature work follows the `source-audit` skill at full strictness.
 
 ## Two separate tracks
@@ -21,6 +21,7 @@ Status: [docs/ROADMAP.md](docs/ROADMAP.md). Literature work follows the `source-
 
 - Document EOS and composition, units, channels, mass convention (Dirac or Landau), interaction assumptions and exact source formulas.
 - Inherited β<sub>n</sub> = 0.68, Bottaro's ρ and contact terms, Shternin's coefficients and Alford's widths are different, possibly overlapping approximations, not multiplicative corrections.
+- Protect what exists: keep the reference CSVs, figures and baseline rate functions; prefer optional modules and explicit parameters, with regression, analytic-limit and convergence tests.
 - A full MMU extension separately justifies pion polarization, neutral and charged modes, πN vertices, weak-current diagrams, widths and EOS feedback.
 - `make test`; `make results` when outputs change.
 

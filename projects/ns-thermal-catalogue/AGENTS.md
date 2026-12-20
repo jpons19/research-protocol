@@ -1,6 +1,6 @@
 # AGENTS.md: ns-thermal-catalogue
 
-Project rules on top of the global protocol. Curated catalogue of thermally emitting neutron stars with a
+Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Curated catalogue of thermally emitting neutron stars with a
 source-by-source literature audit. Layout: [README.md](README.md). Status: [docs/ns_thermal_literature_audit.md](docs/ns_thermal_literature_audit.md)
 and [PROVENANCE.md](PROVENANCE.md). Source review follows the `source-audit` skill.
 
