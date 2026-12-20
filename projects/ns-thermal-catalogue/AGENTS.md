@@ -17,12 +17,8 @@ and [PROVENANCE.md](PROVENANCE.md). Source review follows the `source-audit` ski
 2. Record accepted alternatives, excluded values and reasons in the audit.
 3. Update `data/review_decisions.json`; preserve original measurements.
 4. Update export, plotting and HTML synchronization as needed.
-5. `python scripts/rebuild.py && python scripts/validate_project.py` (wrap as `make test`); inspect figure and HTML before committing.
+5. `make rebuild && make test` (`scripts/rebuild.py`, then `scripts/validate_project.py`); inspect figure and HTML before committing.
 
 ## Publishing
 
-`docs/` is the GitHub Pages root (`docs/index.html`, `.nojekyll`). Generated figures are tracked on purpose.
-
-## Cleanup
-
-`GITHUB_UPLOAD.md` (one-time zip-to-GitHub instructions) is obsolete: remove or keep only the GitHub Pages part in the README.
+`docs/` is the GitHub Pages root (`docs/index.html`, `.nojekyll`; Settings → Pages → branch `main`, folder `/docs`). Generated figures are tracked on purpose. `docs/project_readme.md` is a copy of `README.md` made by `rebuild.py`; edit only the README.
