@@ -16,6 +16,10 @@ Status (single progress document): [docs/project_summary.html](docs/project_summ
 - `docs/equations_*.md` are reference appendices with explicit equations, not progress notes.
 - At the end of each step update in `docs/project_summary.html`: status box, result section (A1, A2, …), caveats, conclusions, workplan tags (section 6) and session log. Step notes go into its log, not separate files.
 
+## Records
+
+References and reading levels: section 8 of `docs/project_summary.html`; validations and step notes: its session log (section 7). No separate `docs/REFERENCES.md` or `docs/VERIFICATION_LOG.md`.
+
 ## Conventions
 
 Signature (−,+,+,+). Bach<sub>ab</sub> = ∇<sup>c</sup>∇<sup>d</sup>C<sub>acbd</sub> + ½R<sup>cd</sup>C<sub>acbd</sub>; δ(∫√−g C²)/δg<sub>ab</sub> = −4√−g Bach<sup>ab</sup>; Mannheim's W = −2 Bach.

@@ -11,6 +11,10 @@ Status: [studies/STATUS.md](studies/STATUS.md).
 - `axion-kg` (GitHub) and `numba-kernels` (local): archived experiments (first Klein–Gordon runs, Numba kernels, ε sweeps). Do not build on them; the owner decides whether to merge or delete.
 Do not create further branches without asking.
 
+## Records
+
+Bibliography: `paper/refs.bib`. Validations: `docs/validation.md` and `studies/results/numerics_study.md`.
+
 ## Campaigns
 
 - Run studies from their directories with the repository root on `PYTHONPATH`; install with `pip install -e '.[campaigns,test]'`.

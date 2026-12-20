@@ -4,6 +4,10 @@ Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synce
 source-by-source literature audit. Layout: [README.md](README.md). Status: [docs/ns_thermal_literature_audit.md](docs/ns_thermal_literature_audit.md)
 and [PROVENANCE.md](PROVENANCE.md). Source review follows the `source-audit` skill.
 
+## Records
+
+Bibliography: `docs/ns_thermal_references.bib` and `data/references.csv`. Source checks: `docs/ns_thermal_literature_audit.md`. Validation: `make test`.
+
 ## Data rules
 
 - `data/measurements.csv`, `sources.csv`, `references.csv`, `web_*.json` and `raw/` are imported evidence: never overwrite a published row to express a review preference.

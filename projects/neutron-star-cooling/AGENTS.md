@@ -3,6 +3,10 @@
 Project rules on top of the global protocol (`.claude/protocol/GLOBAL.md`, synced from jpons19/research-protocol). Non-magnetic NS cooling solver, five CompOSE EOS, reproducible examples
 and a review article draft. Layout: [README.md](README.md). Status: [CHANGELOG.md](CHANGELOG.md) (code and data snapshots); article state in [docs/article/EDITORIAL_NOTES.md](docs/article/EDITORIAL_NOTES.md).
 
+## Records
+
+Bibliography: `docs/article/references.bib` (verification status in `docs/article/EDITORIAL_NOTES.md`). Validations: `docs/VALIDATION.md` and `docs/REPRODUCIBILITY.md`.
+
 ## Reference choices
 
 Target 1.4 M☉, B = 0, Gudmundsson envelope, pairing models 7/12/8, initial uniform T<sub>∞</sub> = 10¹⁰ K, mesh C, max relative cell temperature change 1.25 %. See each `reference/settings.json`.
