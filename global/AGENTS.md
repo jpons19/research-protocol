@@ -49,6 +49,18 @@ Use the `numerical-experiment` skill when setting up or reporting runs. In short
    exact case is missing but a similar one exists, use the closest one, say how it differs from what was asked,
    and let the owner decide whether the difference justifies a new run. Do not start runs nobody asked for.
 
+9. **GitHub Actions approval (all repositories).** Every battery of tests run on GitHub, including reruns,
+   requires the owner's explicit prior approval, regardless of duration or cost. Request approval only for
+   essential validation (e.g. changes to numerical algorithms, executable code, dependencies, tests or CI
+   that materially affect correctness). Do not request or run a test battery for documentation, comments,
+   figures, saved results or other non-essential edits. First perform inexpensive static checks where useful.
+   When approval is warranted, state the repository, exact branch/commit, tests, reason, estimated duration
+   and computing cost; wait for approval and run only that battery. Never rerun without fresh approval.
+   Configure test workflows for manual `workflow_dispatch` only: no automatic runs on pushes, pull requests,
+   or schedules. Keep training runs, parameter sweeps and expensive numerical campaigns outside routine CI.
+   Check the workflow on the actual branch before pushing; legacy branches may still have automatic triggers.
+   Use `[skip ci]` during migration to avoid unapproved runs. The local execution rules in G3.6–G3.8 still apply.
+
 ## G4. Environment
 
 - Baseline: Python 3.12 in a project `.venv/` (the iMac cannot run newer PyTorch builds). CI uses 3.12.
@@ -63,7 +75,9 @@ Use the `numerical-experiment` skill when setting up or reporting runs. In short
 2. Work on `main` by default. Do not create branches or pull requests unless the owner asks or the project
    `AGENTS.md` names a long-lived branch (for example a numerical campaign). Never push with `--force`.
 3. Commit each finished, tested step with a focused message (code, results, or docs/theory; do not mix).
-4. Push to the branch you are on after the tests pass, unless the project says otherwise.
+4. Push to the branch you are on after required, approved tests pass, unless the project says otherwise.
+   If GitHub testing is not essential under G3.9, do not request it; report any verification performed and
+   explicitly state that GitHub tests were not run. Never trigger unapproved CI as a side effect of pushing.
 5. After committing, report: SHA, branch, changed files, what was verified, open checks.
 6. Do not commit: large binaries (checkpoints, NPZ/HDF5 outputs, large downloaded tables such as the LS180
    HDF5), credentials, personal documents, `.venv`, caches. Figures, small CSVs and provider EOS tables
