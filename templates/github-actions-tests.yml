@@ -1,0 +1,33 @@
+# Example for Python/PyTorch research repositories. Adapt dependencies and
+# the unit-test command to the target repository; keep manual-only dispatch.
+name: Tests
+# G3.9: dispatch only after the owner explicitly approves this test battery.
+on:
+  workflow_dispatch:
+
+# Cancel redundant runs on the same ref.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+# Only the unit-test suite runs here; training campaigns and sweeps are separate.
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - name: Install dependencies (CPU-only PyTorch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Run tests (skipped until tests/ exists)
+        run: if [ -d tests ]; then python -m unittest discover -s tests -v; else echo 'No tests/ yet'; fi
